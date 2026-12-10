@@ -177,7 +177,7 @@ class Deck:
     def shuffle(self):
         """Shuffle the deck in place"""
         for i in range(len(self.cards)):
-            r = random.randint(i, range(len(self.cards)))
+            r = random.randint(i, len(self.cards) - 1)
             self.cards[i], self.cards[r] = self.cards[r], self.cards[i]
     
     def draw(self, num=1):
