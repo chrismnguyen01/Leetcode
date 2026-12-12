@@ -16,7 +16,7 @@ Solving problems related to averages, sums, or counts over continuous subarrays 
 
 ### 'Stateless'
 
-[e643](/algorithms/search_algorithms/sliding_window/e643/README.md)
+[e643](/algorithms/search_algorithms/sliding_window/E643.md)
 
 ```python
 class Solution:
@@ -41,7 +41,7 @@ class Solution:
 
 ### Running Count from Last Window
 
-[m1456](/algorithms/search_algorithms/sliding_window/m1456/README.md)
+[m1456](/algorithms/search_algorithms/sliding_window/M1456.md)
 
 ```python
 class Solution:
@@ -71,7 +71,7 @@ class Solution:
 
 ### Different Cases to Move Left and Right pointer
 
-[m1493](/algorithms/search_algorithms/sliding_window/m1493/README.md)
+[m1493](/algorithms/search_algorithms/sliding_window/M1493.md)
 
 ```python
 class Solution:

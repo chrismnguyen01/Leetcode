@@ -130,6 +130,9 @@ def create_readme(path):
 
     print(f"\nCreated: {file_path}")
 
+    relative_path = os.path.relpath(file_path, Path.cwd()).replace("\\", "/")
+
+    print(f"[{title}]({relative_path})")
 
 def main():
     current_path = Path('..').resolve()
