@@ -17,7 +17,7 @@
 ### Graphs and Traversals
 [200. Number of Islands](/algorithms/graph_algorithms/dfs/M200.md)
 
-[735. Asteroid Collision](/data_structures/stacks/M735.md)
+[733. Flood Fill](/algorithms/graph_algorithms/dfs/E733.md)
 
 323.
 
@@ -40,3 +40,13 @@
 ### Sorting, Searching, Hash Maps
 [704. Binary Search](/algorithms/search_algorithms/binary_search/E704.md)
 
+[33. Search in Rotated Sorted Array](/algorithms/search_algorithms/binary_search/M33.md)
+
+[75. Sort Colors](/algorithms/sorting_algorithms/M75.md)
+
+### Stacks and Queues
+[20. Valid Parentheses](/data_structures/stacks/E20.md)
+
+[155. Min Stack](/data_structures/stacks/M155.md)
+
+[739. Daily Temperatures](/data_structures/stacks/M739.md)
