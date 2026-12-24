@@ -329,10 +329,6 @@ If a satellite is unreachable:
 - The system should attempt delivery during future communication opportunities.
 - Operators should be able to see pending commands.
 
-## Additional Functional Requirements
-
-[TO BE EXPANDED]
-
 ---
 
 # 5. Non-Functional Requirements
@@ -409,10 +405,6 @@ The system should provide enough information to understand:
 - Why a communication attempt failed.
 - How long messages spend in queues.
 - Whether telemetry is delayed or missing.
-
-## Additional Non-Functional Requirements
-
-[TO BE EXPANDED]
 
 ---
 
@@ -620,10 +612,6 @@ Stores:
 - Communication logs.
 - Audit records.
 
-## Component Boundaries
-
-[TO BE EXPANDED]
-
 ---
 
 # 7. Communication Lifecycle
@@ -806,10 +794,6 @@ These are different events.
 
 The system must not report a command as completed simply because it was transmitted.
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 8. Ground Station Infrastructure
@@ -880,10 +864,6 @@ If a ground station fails:
 - What is a link budget?
 - What is signal-to-noise ratio?
 - What happens when a ground station becomes unavailable?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -969,10 +949,6 @@ These constraints influence the entire system design.
 - How should telemetry be buffered?
 - How should onboard software recover after a fault?
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 10. Communication Protocols
@@ -1040,10 +1016,6 @@ Disadvantages:
 - Requires schema management.
 - Requires compatible implementations.
 
-### Other Binary Formats
-
-[TO BE EXPANDED]
-
 ## Message Identity
 
 Every command should have a unique identifier.
@@ -1101,10 +1073,6 @@ The system should support:
 - How do we handle duplicate messages?
 - How do we handle out-of-order messages?
 - How do we evolve a protocol without breaking older satellites?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -1257,10 +1225,6 @@ The system should avoid executing dependent commands prematurely.
 - How should commands be prioritized?
 - How should command state be persisted?
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 12. Telemetry and Data Processing
@@ -1384,10 +1348,6 @@ Other telemetry may be stored in relational databases or object storage.
 - How do we detect missing telemetry?
 - How do we generate alerts from telemetry?
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 13. Distributed Systems Considerations
@@ -1502,10 +1462,6 @@ The system needs a strategy for:
 - What happens if a message consumer crashes?
 - How does a consumer resume processing?
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 14. Reliability and Fault Tolerance
@@ -1589,10 +1545,6 @@ The system should know how to recover from:
 - How do we recover queued commands after a restart?
 - How do we detect a failed satellite?
 - How do we distinguish a failure from temporary unreachability?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -1682,10 +1634,6 @@ The Bundle Protocol is one example of a protocol designed for DTN environments.
 - What happens when onboard storage fills up?
 - How should stale commands be handled?
 - How do we prioritize messages during limited connectivity?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -1786,10 +1734,6 @@ The system should record:
 - What is authenticated encryption?
 - How should keys be rotated?
 - Why is audit logging important?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -1911,10 +1855,6 @@ For example:
 - How do you avoid duplicate records?
 - How do you ensure command state is durable?
 
-## Deeper Technical Details
-
-[TO BE EXPANDED]
-
 ---
 
 # 18. Scalability and Performance
@@ -1998,10 +1938,6 @@ Important metrics include:
 - How would you prevent queue buildup?
 - What are the system bottlenecks?
 - How would you improve command delivery latency?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -2112,10 +2048,6 @@ Examples:
 - How would you detect a missing satellite?
 - What metrics indicate a bottleneck?
 - How would you detect telemetry ingestion delays?
-
-## Deeper Technical Details
-
-[TO BE EXPANDED]
 
 ---
 
@@ -2268,10 +2200,6 @@ Ground station infrastructure loses connectivity to the central application.
 - Reconcile messages using unique identifiers.
 - Detect duplicates and gaps.
 
-## Additional Failure Scenarios
-
-[TO BE EXPANDED]
-
 ---
 
 # 21. Tradeoffs and Design Decisions
@@ -2332,99 +2260,6 @@ Multiple:
 Strong consistency may be important for command authorization and command state transitions.
 
 Eventual consistency may be acceptable for dashboards and historical telemetry processing.
-
-## Additional Tradeoffs
-
-[TO BE EXPANDED]
-
----
-
-# 22. Advanced System Design Topics
-
-This section is reserved for topics that may come up during deeper architectural discussions.
-
-## Networking
-
-- [ ] TCP vs. UDP.
-- [ ] QUIC.
-- [ ] IP routing.
-- [ ] NAT.
-- [ ] MTU.
-- [ ] Packet loss.
-- [ ] Retransmission.
-- [ ] Congestion control.
-- [ ] Network latency.
-- [ ] Bandwidth.
-- [ ] Signal-to-noise ratio.
-- [ ] Link budget.
-- [ ] Radio-frequency communication.
-- [ ] Modulation and demodulation.
-
-## Distributed Systems
-
-- [ ] CAP theorem.
-- [ ] Eventual consistency.
-- [ ] Leader election.
-- [ ] Distributed locking.
-- [ ] Consensus algorithms.
-- [ ] Replication.
-- [ ] Partitioning.
-- [ ] Message ordering.
-- [ ] Exactly-once processing.
-- [ ] Idempotency.
-- [ ] Event sourcing.
-- [ ] CQRS.
-- [ ] Backpressure.
-
-## Storage
-
-- [ ] Database indexing.
-- [ ] Database partitioning.
-- [ ] Write-ahead logs.
-- [ ] Replication.
-- [ ] Transactions.
-- [ ] Time-series databases.
-- [ ] Object storage.
-- [ ] Data retention.
-
-## Satellite Communication
-
-- [ ] LEO vs. MEO vs. GEO.
-- [ ] Satellite contact windows.
-- [ ] Ground station scheduling.
-- [ ] Store-and-forward.
-- [ ] Delay-Tolerant Networking.
-- [ ] Bundle Protocol.
-- [ ] Onboard storage.
-- [ ] Link availability.
-- [ ] Communication constraints.
-
-## Reliability
-
-- [ ] Retry strategies.
-- [ ] Exponential backoff.
-- [ ] Circuit breakers.
-- [ ] Health checks.
-- [ ] Heartbeats.
-- [ ] Failover.
-- [ ] Redundancy.
-- [ ] Recovery after restart.
-- [ ] Disaster recovery.
-
-## Security
-
-- [ ] Mutual authentication.
-- [ ] Digital signatures.
-- [ ] Message authentication codes.
-- [ ] Encryption.
-- [ ] Replay protection.
-- [ ] Key rotation.
-- [ ] Certificate management.
-- [ ] Audit logging.
-
-## Advanced Topics
-
-[TO BE EXPANDED]
 
 ---
 
@@ -2535,10 +2370,6 @@ Focus:
 - Basic persistence.
 - Communication failures.
 
-**My Design:**
-
-[TO BE FILLED]
-
 ## Exercise 2: Satellite Fleet
 
 **Prompt:**
@@ -2551,10 +2382,6 @@ Focus:
 - Command scheduling.
 - Message partitioning.
 - Database scalability.
-
-**My Design:**
-
-[TO BE FILLED]
 
 ## Exercise 3: Intermittent Connectivity
 
@@ -2569,10 +2396,6 @@ Focus:
 - Local buffering.
 - Retry mechanisms.
 
-**My Design:**
-
-[TO BE FILLED]
-
 ## Exercise 4: High-Volume Telemetry
 
 **Prompt:**
@@ -2585,10 +2408,6 @@ Focus:
 - Time-series databases.
 - Backpressure.
 - Data retention.
-
-**My Design:**
-
-[TO BE FILLED]
 
 ## Exercise 5: Highly Reliable Command Delivery
 
@@ -2604,10 +2423,6 @@ Focus:
 - Recovery.
 - Command state machines.
 
-**My Design:**
-
-[TO BE FILLED]
-
 ## Exercise 6: Multiple Ground Stations
 
 **Prompt:**
@@ -2620,10 +2435,6 @@ Focus:
 - Failover.
 - Session management.
 - Geographic availability.
-
-**My Design:**
-
-[TO BE FILLED]
 
 ## Exercise 7: Security-Critical Communication
 
@@ -2638,10 +2449,6 @@ Focus:
 - Replay protection.
 - Key management.
 - Auditability.
-
-**My Design:**
-
-[TO BE FILLED]
 
 ---
 
@@ -2678,99 +2485,3 @@ Focus:
 - [Redis Documentation](https://redis.io/docs/latest/)
 
 ---
-
-# 26. Final Interview Checklist
-
-## Problem Definition
-
-- [ ] Clarify what communication means.
-- [ ] Determine whether communication is bidirectional.
-- [ ] Determine the number of satellites.
-- [ ] Understand the communication frequency.
-- [ ] Understand data types and volumes.
-- [ ] Identify connectivity constraints.
-- [ ] Establish reliability requirements.
-
-## Architecture
-
-- [ ] Identify all major components.
-- [ ] Explain component responsibilities.
-- [ ] Draw the high-level architecture.
-- [ ] Explain how services communicate.
-- [ ] Explain the ground station's role.
-- [ ] Explain the satellite's role.
-
-## Command Processing
-
-- [ ] Explain the command lifecycle.
-- [ ] Explain durable command storage.
-- [ ] Explain command queuing.
-- [ ] Explain acknowledgments.
-- [ ] Explain duplicate detection.
-- [ ] Explain idempotency.
-- [ ] Explain command expiration.
-
-## Telemetry
-
-- [ ] Explain the telemetry pipeline.
-- [ ] Explain message serialization.
-- [ ] Explain ingestion.
-- [ ] Explain deduplication.
-- [ ] Explain out-of-order data.
-- [ ] Explain telemetry storage.
-- [ ] Explain historical queries.
-
-## Distributed Systems
-
-- [ ] Explain synchronous vs. asynchronous communication.
-- [ ] Explain message brokers.
-- [ ] Explain delivery guarantees.
-- [ ] Explain eventual consistency.
-- [ ] Explain backpressure.
-- [ ] Explain retries.
-- [ ] Explain fault tolerance.
-
-## Reliability and Security
-
-- [ ] Explain ground station failure recovery.
-- [ ] Explain satellite disconnection handling.
-- [ ] Explain database failure handling.
-- [ ] Explain authentication.
-- [ ] Explain authorization.
-- [ ] Explain message integrity.
-- [ ] Explain replay protection.
-- [ ] Explain key management.
-
-## Performance
-
-- [ ] Identify system bottlenecks.
-- [ ] Explain horizontal scaling.
-- [ ] Explain telemetry partitioning.
-- [ ] Explain command prioritization.
-- [ ] Explain communication scheduling.
-- [ ] Explain observability.
-
----
-
-# Final Goal
-
-I should be able to take the broad prompt:
-
-**"Design a system that communicates with a satellite."**
-
-And independently:
-
-1. Ask the right clarifying questions.
-2. Establish reasonable assumptions.
-3. Design a complete high-level architecture.
-4. Explain the command and telemetry data flows.
-5. Justify the communication and storage technologies.
-6. Handle intermittent connectivity.
-7. Explain how the system recovers from failures.
-8. Discuss security and reliability.
-9. Identify bottlenecks and scaling requirements.
-10. Defend my architectural decisions and discuss tradeoffs.
-
-The goal is not to memorize one satellite architecture.
-
-The goal is to demonstrate that I can take an ambiguous engineering problem, decompose it into manageable components, design a working system, and reason through the difficult parts.
